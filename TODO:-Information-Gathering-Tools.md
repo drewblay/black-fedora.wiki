@@ -1,4 +1,3 @@
-## Information Gathering
 * acccheck
 * ace-voip
 * Amap

@@ -2,7 +2,7 @@
 * Arachni
 * BBQSQL
 * BlindElephant
-* BurpSuite
+* ~~BurpSuite~~
 * CutyCapt
 * DAVTest
 * deblaze
